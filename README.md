@@ -1,0 +1,2 @@
+# AIfashionshit
+AI model playground
